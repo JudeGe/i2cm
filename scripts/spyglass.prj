@@ -1,0 +1,8 @@
+# Run from repository root. Requires installed/licensed SpyGlass.
+set_option top i2cm
+set_option language_mode verilog
+read_file -type sourcelist rtl/files.f
+read_file -type sgdc scripts/i2cm.sgdc
+current_goal lint/lint_rtl -top i2cm
+run_goal
+# Review CDC/reset/I/O tri-state findings with the target technology library.

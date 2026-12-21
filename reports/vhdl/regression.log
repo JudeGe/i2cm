@@ -1,0 +1,11 @@
+VCD info: dumpfile reports/vhdl/regression.vcd opened for output.
+PASS write/APB/shadow/IRQ
+PASS repeated START/burst read
+PASS 32 bytes/reverse endian
+PASS NACK/fault lock
+PASS stretching/timeout
+PASS exact bit timing: 100k/400k/1M/3.33M/5M
+PASS reset/disabled timeout/W1C collision/masking
+PASS multi-STOP/command continuation
+PASS ALL (12223 checks)
+reports/vhdl/tb_regression.v:241: $finish called at 376000000 (1ps)

@@ -1,0 +1,14 @@
+.tools/
+reports/*.vvp
+reports/*.vcd
+reports/vhdl/work/
+reports/vhdl/*.vcd
+reports/vhdl/*.vvp
+reports/vhdl/i2cm_synth.v
+reports/vhdl/synthesized.log
+reports/vhdl/tb_regression.v
+doc/preview/
+doc/IMG_0289.png
+fpga/output_files/
+fpga/db/
+fpga/incremental_db/
